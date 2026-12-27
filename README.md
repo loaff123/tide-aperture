@@ -1,5 +1,7 @@
 # Tide Aperture
 
+[Try Tide Aperture · 在线体验](https://loaff123.github.io/tide-aperture/)
+
 Eight days of tide gauge time can produce very different harmonic fits. Recording for four days, then returning on day 42, limits the worst coefficient-pair shift to 38.61 mm in this experiment. Putting the same hours back to back allows a 1,273.85 mm shift for the same 10 mm RMS disturbance.
 
 Use this to compare short sampling designs and teach harmonic separation. **Research only. Never use for navigation, safety decisions or operational forecasting.** The recommendation minimises sensitivity of fitted coefficients. It beat the latest start on held-out prediction error in only 9 of 48 comparisons.

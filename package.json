@@ -1,0 +1,17 @@
+{
+  "name": "tide-aperture",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "sh tests/run.sh",
+    "demo": "node cli.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.0",
+    "playwright": "1.62.1"
+  }
+}

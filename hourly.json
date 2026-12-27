@@ -1,0 +1,216 @@
+{
+  "horizons": 640,
+  "scenarios": 215424,
+  "changed": 21,
+  "rows": [
+    {
+      "terms": 5,
+      "days": 3,
+      "changes": [
+        {
+          "h": 22,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 23,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 24,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 25,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 26,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 27,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 28,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 29,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 30,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 31,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 32,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 33,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 34,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 35,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 36,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 37,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 38,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 39,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        },
+        {
+          "h": 40,
+          "aligned": 10,
+          "hourly": 19,
+          "excessMm": 0.00792
+        }
+      ]
+    },
+    {
+      "terms": 5,
+      "days": 4,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 5,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 6,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 7,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 8,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 9,
+      "changes": []
+    },
+    {
+      "terms": 5,
+      "days": 10,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 3,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 4,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 5,
+      "changes": [
+        {
+          "h": 39,
+          "aligned": 34,
+          "hourly": 33,
+          "excessMm": 0.201277
+        }
+      ]
+    },
+    {
+      "terms": 8,
+      "days": 6,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 7,
+      "changes": [
+        {
+          "h": 38,
+          "aligned": 31,
+          "hourly": 24,
+          "excessMm": 0.161568
+        }
+      ]
+    },
+    {
+      "terms": 8,
+      "days": 8,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 9,
+      "changes": []
+    },
+    {
+      "terms": 8,
+      "days": 10,
+      "changes": []
+    }
+  ]
+}

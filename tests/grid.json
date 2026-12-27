@@ -1,0 +1,44 @@
+[
+  {
+    "days": 4,
+    "horizon": 60,
+    "terms": 8,
+    "outage": true
+  },
+  {
+    "days": 3,
+    "horizon": 21,
+    "terms": 8,
+    "outage": true
+  },
+  {
+    "days": 5,
+    "horizon": 45,
+    "terms": 5,
+    "outage": true
+  },
+  {
+    "days": 10,
+    "horizon": 60,
+    "terms": 8,
+    "outage": false
+  },
+  {
+    "days": 10,
+    "horizon": 21,
+    "terms": 5,
+    "outage": false
+  },
+  {
+    "days": 3,
+    "terms": 5,
+    "horizon": 22,
+    "outage": "hourly"
+  },
+  {
+    "days": 4,
+    "terms": 8,
+    "horizon": 60,
+    "outage": "hourly"
+  }
+]

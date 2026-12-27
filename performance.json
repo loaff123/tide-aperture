@@ -1,0 +1,13 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed": [
+    365.68,
+    354.43,
+    422.06,
+    443.96,
+    449.56
+  ],
+  "peakMiB": 59.23046875
+}

@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "config": { "days": 4, "horizon": 60, "terms": 8, "outage": true },
+      "start": 42,
+      "designs": 901,
+      "pairs": 7208,
+      "max_relative_error": 1.2032725245030936e-13,
+      "refit_max_abs_mm": 1.2079226507921703e-12,
+      "rms_error_mm": 1.7763568394002505e-15,
+      "attainment_relative": 2.220446049250313e-16
+    },
+    {
+      "config": { "days": 3, "horizon": 21, "terms": 8, "outage": true },
+      "start": 14,
+      "designs": 208,
+      "pairs": 1664,
+      "max_relative_error": 1.8748689226875456e-13,
+      "refit_max_abs_mm": 4.348521542851813e-12,
+      "rms_error_mm": 1.7763568394002505e-15,
+      "attainment_relative": 1.5543122344752192e-15
+    },
+    {
+      "config": { "days": 5, "horizon": 45, "terms": 5, "outage": true },
+      "start": 10,
+      "designs": 756,
+      "pairs": 3780,
+      "max_relative_error": 2.0678703160104978e-14,
+      "refit_max_abs_mm": 1.7674750552032492e-13,
+      "rms_error_mm": 1.7763568394002505e-15,
+      "attainment_relative": 8.881784197001252e-16
+    },
+    {
+      "config": { "days": 10, "horizon": 60, "terms": 8, "outage": false },
+      "start": 43,
+      "designs": 41,
+      "pairs": 328,
+      "max_relative_error": 3.4389925583431864e-14,
+      "refit_max_abs_mm": 6.021849685566849e-13,
+      "rms_error_mm": 0.0,
+      "attainment_relative": 0.0
+    },
+    {
+      "config": { "days": 10, "horizon": 21, "terms": 5, "outage": false },
+      "start": 11,
+      "designs": 2,
+      "pairs": 10,
+      "max_relative_error": 9.800177264420808e-16,
+      "refit_max_abs_mm": 8.998357614586894e-14,
+      "rms_error_mm": 5.329070518200751e-15,
+      "attainment_relative": 4.440892098500626e-16
+    },
+    {
+      "config": { "days": 3, "terms": 5, "horizon": 22, "outage": "hourly" },
+      "start": 19,
+      "designs": 2091,
+      "pairs": 10455,
+      "max_relative_error": 1.2075188747075203e-14,
+      "refit_max_abs_mm": 4.689582056016661e-13,
+      "rms_error_mm": 0.0,
+      "attainment_relative": 4.440892098500626e-16
+    },
+    {
+      "config": { "days": 4, "terms": 8, "horizon": 60, "outage": "hourly" },
+      "start": 42,
+      "designs": 9063,
+      "pairs": 72504,
+      "max_relative_error": 2.0652149942289644e-13,
+      "refit_max_abs_mm": 1.0160761121369433e-12,
+      "rms_error_mm": 3.552713678800501e-15,
+      "attainment_relative": 8.881784197001252e-16
+    }
+  ],
+  "negative_controls": 15,
+  "designs": 13062,
+  "pairs": 95949,
+  "max_relative_error": 2.0652149942289644e-13
+}

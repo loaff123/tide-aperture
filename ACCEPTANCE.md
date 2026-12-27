@@ -1,0 +1,7 @@
+# Acceptance criteria
+
+- Hourly observations. Two equal visits of d whole days each, starts 0 and s in days, s = d through horizon − d inclusive. Compare adjacent, latest and optimal with identical hours. Enumerate no loss plus any one missing 12-hour block aligned to 00 or 12 UTC within either visit when outage protection is enabled. All selected harmonic terms and intercept are fitted jointly.
+- For a perturbation of RMS 10 mm on retained samples, minimise the largest Euclidean displacement of any single cosine/sine coefficient pair across constituents and scenarios. Report the worst scenario, an attaining disturbance, independent refit and full candidate scores. Reject invalid, non-finite and numerically unresolved systems.
+- Match NumPy SVD reference to 2e-7 relative on at least 1,000 candidate/scenario designs spanning both frequency sets, reproduce winner and witness, and reject at least ten damaged inputs or outputs. Include an alias failure and test all public controls.
+- Replay ≥3 actual NOAA gauges on a common untouched week after day 60. Report prediction errors separately, include losses and ties. On Linux, one CPU thread, 60-day search with 4-day visits, eight constituents and outage protection under 5 seconds and 384 MiB peak RSS.
+- Local CLI, bilingual interactive planner, change settings, inspect alternatives, export and check numerical results. Subpath, keyboard, desktop, mobile emulation, accessibility scan, console, network and download tests. Rebuild from clean archive and review before release. Verify online separately.
